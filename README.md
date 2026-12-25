@@ -1,5 +1,5 @@
 <!-- BANNER_START -->
-<img src="https://i.pinimg.com/originals/ca/a2/8b/caa28b84ea332121f2b80e52d8f2a3ae.jpg" alt="pinterest banner" width="100%">
+<img src="https://i.pinimg.com/originals/62/82/1e/62821e5ea8ad01c8a23fe92847ffa0a0.jpg" alt="pinterest banner" width="100%">
 <!-- BANNER_END -->
 
 ```js
